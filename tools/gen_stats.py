@@ -111,8 +111,9 @@ def contrib_svg(u):
     shades = ["#1a2030", "#3b2f6b", "#5b46a8", "#8a6ff0", "#c3b2ff"]
     peak = max([d["contributionCount"] for w in weeks for d in w["contributionDays"]] + [1])
     b = panel(W, h)
-    b += t(40, 38, f"{total} contributions in the last year", 16, TEXT, 600)
-    b += t(W - 40, 38, f"updated {date.today().isoformat()}", 12, MUTED, 400, MONO, "end")
+    noun = "contribution" if total == 1 else "contributions"
+    b += t(40, 38, f"{total} {noun} in the last year", 16, TEXT, 600)
+    b += t(40, h - 22, f"updated {date.today().isoformat()}", 12, MUTED, 400, MONO)
     for r, name in [(1, "Mon"), (3, "Wed"), (5, "Fri")]:
         b += t(left - 12, top + r * (cell + gap) + 12, name, 11, MUTED, anchor="end")
     month, last_label = None, -9
