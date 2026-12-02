@@ -5,6 +5,7 @@
 <br/>
 
 <a href="https://github.com/lutfiulger"><img src="assets/btn-github.svg" height="52" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/lutfiulger/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
 <a href="mailto:ulgerlutfi7@gmail.com"><img src="assets/btn-mail.svg" height="52" alt="E-mail" /></a>
 
 </div>
@@ -62,6 +63,7 @@
 <div align="center">
 
 <a href="https://github.com/lutfiulger"><img src="assets/btn-github.svg" height="52" alt="GitHub" /></a>
+<a href="https://www.linkedin.com/in/lutfiulger/"><img src="assets/btn-linkedin.svg" height="52" alt="LinkedIn" /></a>
 <a href="mailto:ulgerlutfi7@gmail.com"><img src="assets/btn-mail.svg" height="52" alt="E-mail" /></a>
 
 <br/><br/>
