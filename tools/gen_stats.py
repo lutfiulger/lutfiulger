@@ -106,7 +106,7 @@ def contrib_svg(u):
     weeks = u["contributionsCollection"]["contributionCalendar"]["weeks"]
     total = u["contributionsCollection"]["contributionCalendar"]["totalContributions"]
     cell, gap = 16, 4
-    left, top = 56, 58
+    left, top = 56, 78
     h = top + 7 * (cell + gap) + 44
     shades = ["#1a2030", "#3b2f6b", "#5b46a8", "#8a6ff0", "#c3b2ff"]
     peak = max([d["contributionCount"] for w in weeks for d in w["contributionDays"]] + [1])
